@@ -22,11 +22,17 @@ The result is a near 1:1 idea of what a faithful modern day Toontown could've lo
 
 **A:** Go ahead! This project is open sourced for that exact reason. Open an issue/pull request and I'll review it.
 
+I do not accept AI pull requests. ***Especially*** art.
+
 **Q:** Can I use _____?
 
 **A:** Go right ahead, no need for permission at all but credit would be nice.
 
 My only request is that you don't steal the credit for yourself or anyone else. I worked on this pack for about 3 whole years, and in that time I had to deal with a lot of issues with even just publishing the pack...so for something like that to happen wouldn't be right under any circumstances.
+
+I also ask, for any vibecoded/heavily AI projects, ***do not use my work***. While I'm not strictly anti-AI, I am pro-human development and I do not feel comfortable having my name/work or the work of others associated with heavy AI usage with little to no human involvement.
+
+This should go without saying but I reserve the right to revoke these permissions on a per-project basis as I see fit (though I rarely do).
 
 **Q:** Some things look a bit different from the original game. Why is that?
 
@@ -52,11 +58,11 @@ It's also possible that I made a mistake. In which case, please open an issue/pu
 
 **Q:** Will this continue to be updated?
 
-**A:** Of course! There's still some minor issues to work out, so please open an issue if you see something (or contact me on Discord).
+**A:** Not significantly. As it stands, this repo is more or less finished. There is still room for improvement/polish, and I may end up doing that eventually.
 
 **Q:** Does this make any use of upscaling?
 
-**A:** *For the most part,* no. Because Spotify dates to around 2008, many textures for content like Field Offices or the Silly Meter are missing, and possibly even lost to time. So for these cases, I opted to use AI upscaling using ESRGAN. Most (but not all) textures use [HDCube](https://github.com/Venomalia/HDcube). While it's designed around GameCube textures (which it looks fantastic on), it worked remarkably well on anything missing from Spotify. So in the interest of keeping a consistently clean picture throughout, I decided to use upscaling and manual editing for anything missing.
+**A:** *For the most part,* no. Because Spotify dates to around 2008, many textures for content like Field Offices or the Silly Meter are missing, and possibly even lost to time. So for these cases, I opted to use upscaling using ESRGAN. Most (but not all) textures use [HDCube](https://github.com/Venomalia/HDcube). While it's designed around GameCube textures (which it looks fantastic on), it worked remarkably well on anything missing from Spotify. So in the interest of keeping a consistently clean picture throughout, I decided to use upscaling and manual editing for anything missing.
 
 For the record, ***I will (mostly, see eye textures and TTR Toon Hall) not be adding upscales to anything that isn't already part of a palette at this time.*** It might come later, but for now, I'm keeping it strictly to anything already palettized that doesn't have an HD equivalent.
 
